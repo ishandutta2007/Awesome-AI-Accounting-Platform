@@ -42,6 +42,7 @@
 | **[Booke AI](https://booke.ai/)** | OCR receipt parsing, AI categorization for QuickBooks/Xero & robotic data extraction. | Private (~$5M funding) | **$35 / month** (Smart plan) | 30-day free trial (Up to 30 tasks) |
 | **[Puzzle](https://www.puzzle.io/)** | Autonomous double-entry ledger built for startups with tax-readiness & cap-table tracking. | Private (~$15M funding) | **$30 / month** (Software core) | 14-day free trial (Core software) |
 | **[Truewind](https://www.truewind.ai/)** | AI-powered fractional CFO services, automated bookkeeping & month-end closing package. | Private (~$3M funding) | Custom quotes (Starts ~$500/mo) | No free trial (Sales demo required) |
+| **[QuickSinq](https://quicksinq.com/)** | Review PayPal Business sales, expenses, and fees before posting to Wave. AI suggests accounts for some unmatched manual imports. Requires a separately billed Wave Pro or Advisor plan. | Not disclosed | **$9 USD / month** or **$90 USD / year** | No permanent free plan |
 
 ---
 
