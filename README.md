@@ -42,6 +42,7 @@
 | **[Booke AI](https://booke.ai/)** | OCR receipt parsing, AI categorization for QuickBooks/Xero & robotic data extraction. | Private (~$5M funding) | **$35 / month** (Smart plan) | 30-day free trial (Up to 30 tasks) |
 | **[Puzzle](https://www.puzzle.io/)** | Autonomous double-entry ledger built for startups with tax-readiness & cap-table tracking. | Private (~$15M funding) | **$30 / month** (Software core) | 14-day free trial (Core software) |
 | **[Truewind](https://www.truewind.ai/)** | AI-powered fractional CFO services, automated bookkeeping & month-end closing package. | Private (~$3M funding) | Custom quotes (Starts ~$500/mo) | No free trial (Sales demo required) |
+| **[Octobooks](https://octobooks.ai/)** | AI bookkeeping for small companies in the UK, Germany and Austria: double-entry ledger, VAT returns, bank matching & a remote MCP connector for Claude. | Bootstrapped (no funding) | **£15 / month** (Solo) | 7-day free trial, no card |
 
 ---
 
